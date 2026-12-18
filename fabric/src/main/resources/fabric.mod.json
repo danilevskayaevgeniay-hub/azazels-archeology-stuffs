@@ -15,12 +15,12 @@
   "icon": "assets/azazels_archeology_stuffs/icon.png",
   "environment": "*",
   "entrypoints": {
-    "main": [
-      "com.example.fabric.ExampleModFabric"
-    ],
-    "client": [
-      "com.example.fabric.client.ExampleModFabricClient"
-    ]
+  "main": [
+    "com.azazel.fabric.AzazelsArcheologyStuffsFabric"
+  ],
+  "client": [
+    "com.azazel.fabric.client.AzazelsArcheologyStuffsFabricClient"
+  ]
   },
   "mixins": [
     "azazels_archeology_stuffs.mixins.json"
