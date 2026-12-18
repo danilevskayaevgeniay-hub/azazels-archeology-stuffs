@@ -4,7 +4,7 @@ import net.neoforged.fml.common.Mod;
 
 import com.azazel.AzazelsArcheologyStuffs;
 
-@Mod(ExampleMod.MOD_ID)
+@Mod(AzazelsArcheologyStuffs.MOD_ID)
 public final class AzazelsArcheologyStuffsNeoForge {
     public AzazelsArcheologyStuffsNeoForge() {
         // Run our common setup.
