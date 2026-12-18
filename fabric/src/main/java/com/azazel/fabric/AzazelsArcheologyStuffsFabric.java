@@ -1,8 +1,8 @@
-package com.example.fabric;
+package com.azazel.fabric;
 
 import net.fabricmc.api.ModInitializer;
 
-import com.example.ExampleMod;
+import com.azazel.AzazelsArcheologyStuffs;
 
 public final class ExampleModFabric implements ModInitializer {
     @Override
