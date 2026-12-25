@@ -7,72 +7,72 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:bone",
-          "weight": 25
+          "weight": 20
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:rotten_flesh",
-          "weight": 19
+          "weight": 18
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:coal",
-          "weight": 15
+          "weight": 19
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:string",
-          "weight": 15
+          "weight": 23
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-          "weight": 12
+          "weight": 16
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:leather_chestplate",
-          "weight": 2
+          "weight": 0.4
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:leather_helmet",
-          "weight": 2
+          "weight": 0.4
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:leather_leggings",
-          "weight": 2
+          "weight": 0.4
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:leather_boots",
-          "weight": 2
+          "weight": 0.4
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:chainmail_chestplate",
-          "weight": 1.5
+          "weight": 0.2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:chainmail_helmet",
-          "weight": 1.5
+          "weight": 0.2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:chainmail_leggings",
-          "weight": 1.5
+          "weight": 0.2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:chainmail_boots",
-          "weight": 1.5
+          "weight": 0.2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:stone_axe",
-          "weight": 2
+          "weight": 1.6
         }
       ]
     }
