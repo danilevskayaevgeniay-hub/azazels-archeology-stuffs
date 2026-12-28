@@ -6,7 +6,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "azazels_archeology_stuffs:abandoned_house",
-        "processors": "minecraft:empty",
+        "processors": "azazels_archeology_stuffs:abandoned_house_decay",
         "projection": "rigid"
       }
     },
@@ -15,7 +15,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "azazels_archeology_stuffs:abandoned_house2",
-        "processors": "minecraft:empty",
+        "processors": "azazels_archeology_stuffs:abandoned_house_decay",
         "projection": "rigid"
       }
     },
@@ -24,7 +24,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "azazels_archeology_stuffs:abandoned_house3",
-        "processors": "minecraft:empty",
+        "processors": "azazels_archeology_stuffs:abandoned_house_decay",
         "projection": "rigid"
       }
     }
