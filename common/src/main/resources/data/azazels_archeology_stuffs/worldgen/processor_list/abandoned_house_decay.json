@@ -13,7 +13,7 @@
             "predicate_type": "minecraft:always_true"
           },
           "output_state": {
-            "Name": "minecraft:stone_bricks"
+            "Name": "minecraft:cracked_stone_bricks"
           }
         },
         {
